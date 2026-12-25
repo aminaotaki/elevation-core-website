@@ -1,0 +1,591 @@
+/* General Website Styling */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:arial, sansa-serif;
+    background-color: #ffffff;
+    color: #333333
+    line-height:1.6;
+}
+
+/* Navigation Bar */
+
+header {
+    background-color: #542080;
+    padding: 20px 40px;
+
+}
+
+nav {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: white;
+    font-size: 24px;
+}
+
+nav ul {
+    display:flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+/* Hero Section */
+
+#home {
+    background-color: #F5F0FA;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#home h2 {
+    color: #542080;
+    font-size: 40px;
+    margin-bottom: 20px
+}
+
+#home p {
+    color: #555555;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+#home a {
+    display: inline-block;
+    background-color: #542080;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* About us section */
+
+#about {
+    backgound-color: #E8DDF2;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+#about h2 {
+    color: #542080;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#about p {
+    color: #555555;
+    font-size: 17px;
+    max-width: 750px;
+    line-height: 1.8;
+}
+
+/* About Our Founder */
+#founder {
+    background-color:#F5F0FA;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+#founder h2 {
+    color: #542080;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.founder-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+#founder img {
+    width: 280px;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 15px;
+}
+
+.founder-text{
+    max-width: 500px;
+    text-align: left;
+}
+
+.founder-text h3 {
+    color: #542080;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.founder-text p{
+    color: #555555;
+    font-size: 17px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* AMOKI'S ADVENTURE */
+#amoki {
+    background-color: #ffffff;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+#amoki h2 {
+    color: #542080;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#amoki p {
+    color: #555555;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+#amoki img {
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* AMOKI'S ADVENTURE */
+.amoki-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.amoki-text {
+    max-width: 500px;
+    text-align: left;
+}
+
+.amoki-text h3 {
+    color: #542080;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.amoki-text p{
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/*Mobile responsiveness */
+@media (max-width: 768px) {
+
+    .founder-content,
+    .amoki-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .founder-text,
+    .amoki-text {
+        text-align: center;
+    }
+}
+
+/* Our Outreach */
+#outreach {
+    background-color: #ffffff;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+#outreach h2 {
+    color: #542080;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#outreach p {
+    color; #555555;
+    font-size: 17px;
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+.outreach-gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.outreach-gallery img {
+    width: 280px;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Deaf Hire Section */
+
+.deafhire-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.deafhire-content img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.deafhire-text {
+    flex: 1;
+    text-align: left;
+    color: #542080;
+}
+
+.deafhire-text h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.deafhire-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.deafhire-text {
+    flex: 1;
+    text-align: left;
+    color: #542080;
+}
+
+.deafhire-text h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.deafhire-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+#deaf-hire h2 {
+    text-align: center;
+    color: #542080;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+#projects h2 {
+    text-align: center;
+    color: #542080;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+#projects p {
+    text-align: center;
+    color: #333;
+    font-size: 18px;
+}
+
+#deaf-hire h2 {
+    text-align: center;
+    color: #542080;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+#outreach h2,
+#amoki h2,
+#deaf-hire h2 {
+    font-size: 28px;
+    color: #542080;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#projects h2 {
+    font-size: 36px;
+    color: #542080;
+    text-align: center;
+}
+
+/* Contact Section */
+#contact {
+    background-color: #111111;
+    color: white;
+    padding: 80px 8%;
+}
+
+.contact-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.contact-text {
+    flex: 1;
+}
+
+.contact-text p {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 15px;
+    
+}
+
+.contact-text p {
+    color: #eeeeee;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.contact-email {
+    flex: 0 1 auto;
+    background-color: #542080;
+    padding: 20px 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contact-email p{
+    color: white;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.contact-email a {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .contact-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .contact-text {
+        width: 100%;
+    }
+
+    .contact-email {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .contact-email a {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+}
+
+.social-links a {
+    color: #CDA7F0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+.about-text {
+    flex: 1;
+    text-align: center;
+}
+
+.about-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image img {
+    width: 300px;
+    height: 250px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+}
+
+#about {
+    background-color: #E8DDF2;
+    padding: 60px 20px;
+}
+
+/* Donate AMOKI Section */
+#donate-amoki {
+    background-color: #FFF0B3;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.donate-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.donate-text h2 {
+    color: #6B3f91;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.donate-text p {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.donate-button {
+    display: inline-block;
+    background-color: #6B3F91;
+    color: white;
+    padding: 14px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.donate-button:hover {
+    background-color: #4E286F;
+}
+
+.about-text .donate-button {
+    padding: 10px 24px;
+    font-size: 14px;
+
+}
+
+/* Hero Image */
+.hero-image img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .hero-image img {
+        width: 200px;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img {
+        width: 200px;
+        max-width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 0;
+    }
+}
+@media (max-width: 768px) {
+    .deafhire-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .deafhire-content img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .deafhire-text {
+        text-align: center;
+        width: 100%;
+    }
+
+    .deafhire-text p {
+        font-size: 16px;
+    }
+}
